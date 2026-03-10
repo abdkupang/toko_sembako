@@ -1,0 +1,26 @@
+# Konfigurasi database (berisi kredensial)
+koneksi.php
+
+# Upload gambar barang (user-generated content)
+gambar/barang/*
+!gambar/barang/.gitkeep
+
+# IDE & editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+error_log
+
+# Dependencies (jika ada)
+vendor/
+node_modules/
