@@ -1,5 +1,11 @@
 # 🏪 Toko Sembako — Sistem Penjualan & Manajemen Stok
 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+
 Aplikasi web berbasis PHP untuk manajemen toko sembako dengan fitur penjualan, manajemen stok, dan pengelolaan gudang. Mendukung 3 peran pengguna: **Admin**, **Pelanggan**, dan **Gudang**.
 
 ---
